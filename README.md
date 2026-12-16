@@ -1,5 +1,7 @@
 # FORM-21610: Refutation of Smarandache's Unsolved Problem 9 (`arXiv:math/0010143`)
 
+[![Verify Lean 4](https://github.com/sntntHb/smarandache-problem-9-moment-curve-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/smarandache-problem-9-moment-curve-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264760.svg)](https://doi.org/10.5281/zenodo.25264760)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234960-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4960)
