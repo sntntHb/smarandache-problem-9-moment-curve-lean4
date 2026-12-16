@@ -1,0 +1,16 @@
+{
+  "title": "FORM-21610: Refutation of Smarandache's Unsolved Problem 9 (arXiv:math/0010143)",
+  "description": "From Florentin Smarandache, \"Thirty-Six Unsolved Problems in Number Theory\", [arXiv:math/0010143](https://arxiv.org/abs/math/0010143) (DOI: 10.48550/arxiv.math/0010143), Unsolved Problem 9 (p. 11):",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
